@@ -1,0 +1,3 @@
+[SLACK_SPACE_OFFSET: 0x0001A280 | CLUSTER: 210 | ALLOCATED_HOST: readme_ops.txt]
+PARTIAL_SMS_DRAFT: Meet at Pier 4 warehouse before 23:00. Bring the encrypted NVMe
+and destroy the old SIM card. Do not use corporate Wi-Fi. - V.T.

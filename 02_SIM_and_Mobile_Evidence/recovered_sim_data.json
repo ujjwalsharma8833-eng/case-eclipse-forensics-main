@@ -1,0 +1,83 @@
+{
+  "case_id": "CE-2026-0419",
+  "exhibit": "Exhibit B - Damaged Nano-SIM",
+  "header_metadata": "SIM_DUMP_V1|ICCID:8991045026119847321F|IMSI:404450119847321|MSISDN:+919820144719|DAMAGE:PAD_C3_CLK_SCRATCHED|",
+  "total_recovered_entries": 8,
+  "records": [
+    {
+      "id": "SIM-01",
+      "type": "Contact (EF_ADN)",
+      "slot": 1,
+      "status": "Active",
+      "timestamp": "2026-10-01T09:12:00Z",
+      "party": "V. Thorne",
+      "number": "+91-98201-44719",
+      "content": "Primary suspect alias"
+    },
+    {
+      "id": "SIM-02",
+      "type": "Contact (EF_ADN)",
+      "slot": 2,
+      "status": "Active",
+      "timestamp": "2026-10-03T14:22:10Z",
+      "party": "K. Rao (Ops)",
+      "number": "+91-98112-33091",
+      "content": "Internal accomplice"
+    },
+    {
+      "id": "SIM-03",
+      "type": "Contact (EF_ADN)",
+      "slot": 3,
+      "status": "Deleted (Recovered)",
+      "timestamp": "2026-10-10T18:05:44Z",
+      "party": "Drop_Box_09",
+      "number": "+44-7700-900412",
+      "content": "External exfiltration handler"
+    },
+    {
+      "id": "SIM-04",
+      "type": "SMS (EF_SMS)",
+      "slot": 1,
+      "status": "Active (Inbox)",
+      "timestamp": "2026-10-14T21:10:05Z",
+      "party": "+91-98112-33091",
+      "content": "Did you move the Q3 files to the zip?"
+    },
+    {
+      "id": "SIM-05",
+      "type": "SMS (EF_SMS)",
+      "slot": 2,
+      "status": "Active (Sent)",
+      "timestamp": "2026-10-14T21:14:32Z",
+      "party": "+91-98112-33091",
+      "content": "Yes, renamed to sys_cache_09.dat. Keys in txt."
+    },
+    {
+      "id": "SIM-06",
+      "type": "SMS (EF_SMS)",
+      "slot": 4,
+      "status": "Deleted (Recovered)",
+      "timestamp": "2026-10-14T22:30:19Z",
+      "party": "+44-7700-900412",
+      "content": "Wipe laptop now. Destroy SIM after 23:45."
+    },
+    {
+      "id": "SIM-07",
+      "type": "Call Log (EF_LND)",
+      "slot": 1,
+      "status": "Active (Outgoing)",
+      "timestamp": "2026-10-14T22:25:00Z",
+      "party": "+44-7700-900412",
+      "content": "Duration: 00:02:41"
+    },
+    {
+      "id": "SIM-08",
+      "type": "Call Log (EF_LND)",
+      "slot": 2,
+      "status": "Active (Incoming)",
+      "timestamp": "2026-10-14T22:29:10Z",
+      "party": "+91-98112-33091",
+      "content": "Duration: 00:00:54"
+    }
+  ]
+}
